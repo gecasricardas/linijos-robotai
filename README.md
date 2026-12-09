@@ -5,3 +5,4 @@ Kiekvienas aplankas yra atskiras Arduino sketch'as (aplanko ir .ino failo pavadi
 - `student_8_leila_outreact_nano` – mokyklinis robotas, 8 jutikliai (A5..A0, A7, A6), Leila outreact_v2 protokolas, suderinamas su Android programele (OUTREACT ir kt.). Plokstė: Arduino Nano. Sukompiliuota: 23404 B flash, 1003 B RAM.
 - `linija4809_student_eva_rz7886_v2` – 16 jutikliu per MUX, pinai pritaikyti naujai roboto plokstei (IN2=D11, BTN1=D9).
 - `sensoriu_testas_qtr_nano_rz7886_v2` – 16 jutikliu MUX reiksmiu testas (COM A1, S0 A3, S1 A2, S2 A4, S3 A5).
+- `leila_multi_eva_4809_outreact_v2` – naujausias originalus Leila robotas (ATmega4809 / Nano Every, OUTREACT, 2026-10-21). Is sio kodo pritaikytas `student_8_leila_outreact_nano`.
