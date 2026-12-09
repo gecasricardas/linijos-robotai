@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">RG Line 2025</string>
+
+    <!-- Buttons -->
+    <string name="btn_bluetooth">Bluetooth</string>
+    <string name="btn_set">SET</string>
+    <string name="btn_get">GET</string>
+    <string name="btn_presets">PRESETS</string>
+    <string name="btn_save_as_new">SAVE AS NEW</string>
+    <string name="btn_update_preset">UPDATE PRESET</string>
+    <string name="btn_start">START</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_save">SAVE</string>
+    <string name="btn_calibrate">CALIBRATE</string>
+    <string name="btn_motor_test">MTEST START</string>
+    <string name="btn_motor_test_stop">MTEST STOP</string>
+    <string name="btn_edf_test">EDF START</string>
+    <string name="btn_edf_test_stop">EDF STOP</string>
+    <string name="live">LIVE</string>
+    <string name="drag">DRAG</string>
+
+    <!-- Titles -->
+    <string name="title">Line Following Robot</string>
+    <string name="robot_name_format">Robot: %1$s</string>
+    <string name="robot_name_unknown">Robot: -</string>
+    <string name="management">Control</string>
+    <string name="sensor_readings">Sensor Readings</string>
+    <string name="parameters">Parameters</string>
+
+    <!-- Parameter labels -->
+    <string name="param_kp">KP:</string>
+    <string name="param_rp">RP:</string>
+    <string name="param_slo">SLO:</string>
+    <string name="param_kor">KOR:</string>
+    <string name="param_kd">KD:</string>
+    <string name="param_g">G:</string>
+    <string name="param_gp">GP:</string>
+    <string name="param_edf">EDF:</string>
+    <string name="threshold_percent">Threshold %</string>
+    <string name="out_mode">Out Mode (Spin)</string>
+    <string name="out_time_ms">Out Time (ms)</string>
+    <string name="drag_start_delay_ms">Drag Start Delay (ms)</string>
+    <string name="min_label">Min:</string>
+    <string name="max_label">Max:</string>
+    <string name="live_label">Live:</string>
+    <string name="current_preset_none">Preset: none</string>
+    <string name="current_preset_format">Preset: %1$s</string>
+    <string name="preset_updated_format">Updated: %1$s</string>
+    <string name="preset_robot_format">Robot: %1$s</string>
+
+    <!-- Messages -->
+    <string name="bluetooth_enable_prompt">Turn on Bluetooth</string>
+    <string name="bluetooth_permission_required">Bluetooth permission required</string>
+    <string name="bluetooth_connected">Connected to %1$s</string>
+    <string name="bluetooth_error_connecting">Connection error</string>
+    <string name="bluetooth_send_error">Failed to send</string>
+    <string name="out_react_title">Out reaction (after straight)</string>
+    <string name="out_react_off">Off</string>
+    <string name="out_react_stop">Stop</string>
+    <string name="out_react_reverse">Reverse</string>
+    <string name="out_act_ms">Reaction time (ms)</string>
+    <string name="out_rev_speed">Reverse speed</string>
+    <string name="straight_ms">Straight time (ms)</string>
+    <string name="straight_err">Straight max error</string>
+</resources>

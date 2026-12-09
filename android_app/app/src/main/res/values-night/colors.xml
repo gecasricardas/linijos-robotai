@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="profile_button_bg">#26354E</color>
+    <color name="profile_button_text">#EAF2FF</color>
+    <color name="ui_text_primary">#E7EEFF</color>
+    <color name="ui_text_secondary">#B8C7DF</color>
+    <color name="input_box_bg">#16365C</color>
+    <color name="input_stroke">#6EA8FF</color>
+    <color name="input_hint">#DCE7FF</color>
+    <color name="input_text">#F3F7FF</color>
+    <color name="slider_active">#5C9CFF</color>
+    <color name="slider_inactive">#2F4468</color>
+    <color name="slider_halo">#335C9CFF</color>
+    <color name="slider_kp_thumb">#00AA00</color>
+    <color name="sensor_value_text_dark">#102033</color>
+    <color name="sensor_value_text_light">#FFFFFF</color>
+</resources>

@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.RG_linija2025" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Pagrindinės spalvos -->
+        <item name="colorPrimary">#2196F3</item> <!-- Tamsesnė mėlyna -->
+        <item name="colorPrimaryVariant">#1976D2</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">#FFC107</item> <!-- Gintarinė -->
+        <item name="colorSecondaryVariant">#C79100</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+
+        <!-- Fono ir paviršiaus spalvos -->
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="colorSurface">@color/dark_surface</item>
+        <item name="colorOnSurface">@color/ui_text_primary</item>
+        <item name="android:textColorPrimary">@color/ui_text_primary</item>
+        <item name="android:textColorSecondary">@color/ui_text_secondary</item>
+
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <style name="ContainedButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">?attr/colorPrimary</item>
+        <item name="android:textColor">?attr/colorOnPrimary</item>
+    </style>
+</resources>
