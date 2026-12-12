@@ -10,4 +10,5 @@ Kiekvienas aplankas yra atskiras Arduino sketch'as (aplanko ir .ino failo pavadi
 - `student_turbo_be_bluetooth` – mokinių TURBO linijos robotas BE Bluetooth (Arduino Nano, 8 jutikliai, 2 varikliai RZ7886, turbina). Po įjungimo: ~8 s kalibravimas, 3 s greitas LED mirksėjimas, tada važiuoja; sustoja, jei 1 s nemato linijos.
 - `student_turbo_be_bluetooth_v2` – kaip `student_turbo_be_bluetooth`, bet po įjungimo 2 s pauzė prieš kalibravimą (Arduino Nano).
 - `student_turbo_lgt8f328_be_bluetooth_v2` – kaip `student_turbo_lgt8f328_be_bluetooth`, bet po įjungimo 2 s pauzė prieš kalibravimą (LGT8F328).
+- `JJG_linija_2024_paprastas_v10_ramp` – kaip `JJG_linija_2024_paprastas_v9` (be turbo, be Bluetooth), bet su įsibėgėjimu nuo 0 iki G per 500 ms (ISBEGIMO_LAIKAS), kad startuojant iš vietos robotas neatsistatytų.
 - `android_app` – Android programele (Android Studio / Gradle projektas, MainActivity.java) ir surinktas `RGlinija-app-debug.apk` (2026-10-24), skirta robotams valdyti per Bluetooth.
