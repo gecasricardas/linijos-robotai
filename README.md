@@ -8,4 +8,6 @@ Kiekvienas aplankas yra atskiras Arduino sketch'as (aplanko ir .ino failo pavadi
 - `leila_multi_eva_4809_outreact_v2` – naujausias originalus Leila robotas (ATmega4809 / Nano Every, OUTREACT, 2026-10-21). Is sio kodo pritaikytas `student_8_leila_outreact_nano`.
 - `JJG_linija_2024_paprastas_v9` – mokinių linijos robotas BE turbo, BE Bluetooth (Arduino Nano + TB6612FNG, 8 jutikliai A0–A7, PD valdymas). Po įjungimo: 2 s pauzė, ~8 s kalibravimas, 3 s LED, važiuoja.
 - `student_turbo_be_bluetooth` – mokinių TURBO linijos robotas BE Bluetooth (Arduino Nano, 8 jutikliai, 2 varikliai RZ7886, turbina). Po įjungimo: ~8 s kalibravimas, 3 s greitas LED mirksėjimas, tada važiuoja; sustoja, jei 1 s nemato linijos.
+- `student_turbo_be_bluetooth_v2` – kaip `student_turbo_be_bluetooth`, bet po įjungimo 2 s pauzė prieš kalibravimą (Arduino Nano).
+- `student_turbo_lgt8f328_be_bluetooth_v2` – kaip `student_turbo_lgt8f328_be_bluetooth`, bet po įjungimo 2 s pauzė prieš kalibravimą (LGT8F328).
 - `android_app` – Android programele (Android Studio / Gradle projektas, MainActivity.java) ir surinktas `RGlinija-app-debug.apk` (2026-10-24), skirta robotams valdyti per Bluetooth.
